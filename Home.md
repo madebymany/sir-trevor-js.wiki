@@ -10,3 +10,7 @@ This wiki should hopefully contain lots of information and examples of how to ex
 
 [Sir Trevor in Rails](https://github.com/madebymany/sir-trevor-rails)
 [Sir Trevor in Rails w/Active Admin](https://github.com/madebymany/sir-trevor-rails/wiki/Using-Sir-Trevor-with-ActiveAdmin)
+
+## Technical information
+
+[How the editor works](https://github.com/madebymany/How the editor works)
