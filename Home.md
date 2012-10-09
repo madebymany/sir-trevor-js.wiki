@@ -5,6 +5,7 @@ This wiki should hopefully contain lots of information and examples of how to ex
 ## Customising & Extending
 
 [Creating your own Block types](https://github.com/madebymany/sir-trevor-js/wiki/Creating your own Block types)
+[Custom options](https://github.com/madebymany/sir-trevor-js/wiki/Custom options)
 
 ## Using Sir Trevor in Frameworks
 
