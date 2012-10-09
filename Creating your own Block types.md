@@ -1,5 +1,3 @@
-### Creating your own Blocks
-
 A Block in it's simplest form is made up of some HTML markup, a function that tells it how to render from the JSON data (`loadData`) and a function that tells it how to get serialised into JSON (`toData`).  
 
 A BlockType is defined as follows:
