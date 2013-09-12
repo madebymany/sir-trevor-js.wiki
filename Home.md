@@ -14,4 +14,4 @@ This wiki should hopefully contain lots of information and examples of how to ex
 
 ## Technical information
 
-[How the editor works](https://github.com/madebymany/How the editor works)
+[How the editor works](https://github.com/madebymany/sir-trevor-js/wiki/How-the-editor-works)
