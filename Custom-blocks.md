@@ -1,2 +1,2 @@
-1.[Code](https://github.com/neyre/sir-trevor-wp/blob/master/custom-blocks/Code.js)
-2.[Image with Caption](https://github.com/neyre/sir-trevor-wp/blob/master/custom-blocks/ImageCaption.js) (Replaces Image Block)
+* [Code](https://github.com/neyre/sir-trevor-wp/blob/master/custom-blocks/Code.js)
+* [Image with Caption](https://github.com/neyre/sir-trevor-wp/blob/master/custom-blocks/ImageCaption.js) (Replaces Image Block)
