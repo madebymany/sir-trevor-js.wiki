@@ -3,4 +3,4 @@
 * [Getty Images](https://github.com/caouecs/SirTrevorJS-blocks/blob/master/blocks/gettyimage.js)
 * [SlideShare](https://github.com/caouecs/SirTrevorJS-blocks/blob/master/blocks/slideshare.js)
 * [Ooyala video (with caption and source fields)](https://github.com/aendrew/sir-aendrew-js/blob/master/video-ooyala.js)
-* [Image with caption, source, checkboxes for lightboxing and stretching](https://github.com/aendrew/sir-aendrew-js/blob/master/video-ooyala.js)
+* [Image (with caption, source, checkboxes for lightboxing and stretching)](https://github.com/aendrew/sir-aendrew-js/blob/master/video-ooyala.js)
