@@ -1,8 +1,8 @@
 See issues for this version [here]().
 
-- Remove Dependancies
+- Remove dependencies
 - Make a simpler block API
 
-## What we know does't work
+## What we know doesn't work
 
 - ...
