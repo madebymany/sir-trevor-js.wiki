@@ -4,3 +4,4 @@
 * [SlideShare](https://github.com/caouecs/SirTrevorJS-blocks/blob/master/blocks/slideshare.js)
 * [Ooyala video (with caption and source fields)](https://github.com/aendrew/sir-aendrew-js/blob/master/video-ooyala.js)
 * [Image (with caption, source, checkboxes for lightboxing and stretching)](https://github.com/aendrew/sir-aendrew-js/blob/master/image-extended.js)
+* [iFrame (non-regex reliant)](https://github.com/SgtOddball/sir-trevor-gmaps-block/blob/master/iFrame.js)
