@@ -6,4 +6,4 @@
 * [Image (with caption, source, checkboxes for lightboxing and stretching)](https://github.com/aendrew/sir-aendrew-js/blob/master/image-extended.js)
 * [iFrame (non-regex reliant)](https://github.com/SgtOddball/sir-trevor-gmaps-block/blob/master/iFrame.js)
 
-See also the [Blocks repository](https://github.com/madebymany/sir-trevor-blocks).
+See also the [Sir Trevor Blocks repository](https://github.com/madebymany/sir-trevor-blocks).
