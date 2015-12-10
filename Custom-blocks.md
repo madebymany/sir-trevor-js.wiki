@@ -7,3 +7,5 @@
 * [iFrame (non-regex reliant)](https://github.com/SgtOddball/sir-trevor-gmaps-block/blob/master/iFrame.js)
 
 See also the [Sir Trevor Blocks repository](https://github.com/madebymany/sir-trevor-blocks).
+
+There's also a [Sir Trevor Block Generator](https://github.com/chrishutchinson/sir-trevor-generator) maintained by Chris Hutchinson.
