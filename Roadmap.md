@@ -1,8 +1,20 @@
-See issues for this version [here]().
+0.6
+- New interface
 
-- Remove dependencies
-- Make a simpler block API
+[0.6.1](https://github.com/madebymany/sir-trevor-js/milestone/3)
+- Docs fixes
 
-## What we know doesn't work
+[0.6.2](https://github.com/madebymany/sir-trevor-js/milestone/11)
+- Drag and drop
 
-- ...
+[0.7](https://github.com/madebymany/sir-trevor-js/milestone/7)
+- Reintroduce some functionality removed in 0.6
+
+[0.8](https://github.com/madebymany/sir-trevor-js/milestone/9)
+- New stable data and block api
+
+0.9
+- ?
+
+[1.0](https://github.com/madebymany/sir-trevor-js/milestone/3)
+- ?
