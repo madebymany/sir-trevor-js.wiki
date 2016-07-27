@@ -1,3 +1,5 @@
+http://madebymany.github.io/sir-trevor-js/docs.html#4
+
 Tested in 0.6
 
 * [Soundcloud oEmbed](https://gist.github.com/andrewsprinz/d22cc5e7ffa2d77d84ead3a0dd9bde3d)
